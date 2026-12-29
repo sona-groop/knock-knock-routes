@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Knock Knock Routes</title>
+  <!-- Copyright (C) 2026 Carol and Josh (jhdrummer3). AGPL-3.0-or-later -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#1b2050"/>
+  <circle cx="200" cy="58" r="20" fill="#f7f0cf"/>
+  <path d="M96 248 L118 150 H138 L160 248 Z" fill="#3c4170"/>
+  <path d="M126 238 h4 v-20 h-4z M126.5 206 h3 v-16 h-3z M127 180 h2 v-12 h-2z" fill="#ffd34d"/>
+  <rect x="78" y="44" width="78" height="126" rx="6" fill="#f4f1e4"/>
+  <rect x="86" y="52" width="62" height="118" fill="#cf3a30"/>
+  <rect x="94" y="62" width="20" height="38" fill="#a92a22"/><rect x="120" y="62" width="20" height="38" fill="#a92a22"/>
+  <circle cx="117" cy="122" r="11" fill="none" stroke="#ffd34d" stroke-width="6"/><circle cx="117" cy="110" r="5" fill="#ffd34d"/>
+  <path d="M166 104 q14 18 0 36 M180 94 q22 28 0 56 M194 84 q30 38 0 76" fill="none" stroke="#ffd34d" stroke-width="7" stroke-linecap="round"/>
+</svg>

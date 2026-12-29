@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Knock Knock Routes
+Comment=Drive by ear, knock on doors and meet people: midnight courier, country mail and repairs. An accessible audio game.
+Exec=knock-knock-routes
+Icon=org.sona.KnockKnockRoutes
+Terminal=false
+Categories=Game;AdventureGame;Simulation;
+Keywords=driving;delivery;mail;courier;repair;knock;audio game;accessible;blind;
