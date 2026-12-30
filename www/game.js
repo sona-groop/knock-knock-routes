@@ -16,7 +16,7 @@
 // "after" is a sound that waits for the words before it. G.pv changes whenever the page changes.
 "use strict";
 var KK = (function () {
-var VERSION = "1.0.0", NAME = "Knock Knock Routes", T = KKT, V = KKV, rng = V.rng, say = V.say, snd = V.snd, clamp = V.clamp, hash = V.hash;
+var VERSION = "1.0.1", NAME = "Knock Knock Routes", T = KKT, V = KKV, rng = V.rng, say = V.say, snd = V.snd, clamp = V.clamp, hash = V.hash;
 var JOBS = {
   city: { name: "Midnight Courier", about: "Food, packages and mysterious parcels, in Lantern City, at night.", ids: KKM.PEOPLE.map(function (p) { return p.id; }).concat(["tower"], KKM.NAMES.map(function (_, i) { return "name" + i; })) },
   rural: { name: "Rural Route", about: "The mail of Willow County, over dirt roads and highways.", ids: KKC.PEOPLE.map(function (p) { return p.id; }) },
